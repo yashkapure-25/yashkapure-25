@@ -1,52 +1,64 @@
-<!-- 🔥 BANNER (PUT YOUR IMAGE LINK HERE) -->
+
+<!-- BANNER -->
 <p align="center">
   <img src="https://github.com/yashkapure-25/yashkapure-25/blob/cd57bcc491c743d9db3b820305108ab7c0036f3c/Gemini_Generated_Image_1vulzv1vulzv1vul.png" width="100%" />
- 
 </p>
+
 <h1 align="center">Hi 👋, I'm Yash Kapure</h1>
-<h3 align="center">🚀 AWS Cloud & DevOps Engineer (Entry-Level)</h3>
+<h3 align="center">🚀 AWS Cloud & DevOps Engineer </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?lines=Cloud+Engineer;DevOps+Enthusiast;AWS+%7C+CI%2FCD+%7C+Automation;Building+Scalable+Systems&center=true&width=500&height=45">
+  <img src="https://readme-typing-svg.herokuapp.com?lines=Cloud+Engineer;DevOps+Enthusiast;AWS+%7C+CI%2FCD+%7C+Automation;Building+Cloud+Infrastructure&center=true&width=500&height=45">
 </p>
 
 ---
 
 ## 🧠 About Me
-- 💻 Hands-on experience with AWS cloud infrastructure & CI/CD pipelines  
-- 🔧 Built and deployed cloud-native applications  
-- 📈 Focused on automation, scalability & reliability  
-- 🌍 Open to global Cloud/DevOps opportunities  
+
+- 💻 Hands-on experience with AWS cloud infrastructure and CI/CD pipelines.
+- 🔧 Built and deployed cloud-based applications.
+- ⚙️ Interested in automation, cloud computing and infrastructure management.
+- 📈 Focused on building reliable and scalable systems.
+- 🌍 Open to Cloud and DevOps opportunities.
 
 ---
 
 ## 🛠️ Tech Stack
+
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,github,jenkins,python,linux" />
+  <img src="https://skillicons.dev/icons?i=aws,linux,python,git,github,gitlab,bash" />
 </p>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🔹 Production-Grade 3-Tier Architecture on AWS
-- Designed scalable 3-tier architecture using AWS  
-- Implemented Auto Scaling & Load Balancer  
-- Integrated CI/CD using GitHub Actions  
+### 🔹 1. AWS 3-Tier Web Architecture
 
-👉 https://github.com/yashkapure-25/aws-3-tier-web-architecture  
+- Designed and deployed a 3-tier architecture on AWS.
+- Configured Application Load Balancer and Auto Scaling.
+- Used AWS services for scalable and reliable infrastructure.
+- Implemented CI/CD using GitHub Actions.
 
----
-
-### 🔹 CI/CD Pipeline Automation *(Coming Soon)*
-- GitHub Actions + Docker + AWS  
-- Automated build, test & deploy  
+👉 **GitHub Repository:**  
+https://github.com/yashkapure-25/aws-3-tier-web-architecture
 
 ---
 
-### 🔹 Kubernetes Deployment *(Coming Soon)*
-- Container orchestration using Kubernetes  
-- Focus on scalability & self-healing  
+### 🔹 2. GitLab CI/CD Pipeline – AWS Portfolio Deployment
+
+- Built a CI/CD workflow using GitLab CI/CD.
+- Used React and Vite for the portfolio application.
+- Configured Amazon S3 for storing production build files.
+- Integrated Amazon CloudFront for content delivery.
+- Configured IAM deployment role and CI/CD variables.
+- Used AWS CLI and OIDC for deployment workflow.
+
+👉 **GitLab Repository:**  
+https://gitlab.com/yashkapure-25/portfolio-gitlab-cicd
+
+🌐 **Live Website:**  
+https://dgmki5finaku7.cloudfront.net/
 
 ---
 
@@ -78,16 +90,25 @@
 ## 📫 Connect With Me
 
 <p align="center">
-  <a href="https://deploywithyash.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=vercel"></a>
-  <a href="www.linkedin.com/in/yash-kapure-aws-devops-developer"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"></a>
-  <a href="https://github.com/yashkapure-25"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"></a>
-  <a href="mailto:ypkapure74@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail"></a>
+  <a href="https://deploywithyash.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=vercel">
+  </a>
+  <a href="https://www.linkedin.com/in/yash-kapure-aws-devops-developer">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin">
+  </a>
+  <a href="https://github.com/yashkapure-25">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github">
+  </a>
+  <a href="mailto:ypkapure74@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail">
+  </a>
 </p>
 
 ---
 
-## ⚡ Career Goal
-To build scalable, automated cloud systems and grow into a high-impact DevOps Engineer.
+## 🎯 Career Goal
+
+To build scalable cloud infrastructure, automate deployment workflows and grow as a skilled DevOps and Cloud Engineer.
 
 ---
 
