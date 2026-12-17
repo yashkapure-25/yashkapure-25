@@ -1,6 +1,6 @@
 <!-- BANNER -->
 <p align="center">
-  <img src="https://github.com/yashkapure-25/yashkapure-25/blob/cd57bcc491c743d9db3b820305108ab7c0036f3c/Gemini_Generated_Image_1vulzv1vulzv1vul.png" width="100%" alt="Yash Kapure Banner"/>
+  <img src="./banner.png" width="100%" alt="Yash Kapure | AWS Cloud & DevOps Engineer"/>
 </p>
 
 <h1 align="center">Hi 👋, I'm Yash Kapure</h1>
