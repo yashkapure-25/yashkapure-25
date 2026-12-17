@@ -1,6 +1,6 @@
 <!-- BANNER -->
 <p align="center">
-  <img src="./banner.png" width="100%" alt="Yash Kapure | AWS Cloud & DevOps Engineer"/>
+  <img src="./banner.gif" width="100%" alt="Yash Kapure | AWS Cloud & DevOps Engineer"/>
 </p>
 
 <h1 align="center">Hi 👋, I'm Yash Kapure</h1>
