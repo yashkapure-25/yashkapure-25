@@ -111,7 +111,9 @@
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
   <a href="https://buymeacoffee.com/yashkapure25">
-    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png"/>
+    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png"
+      alt="Buy Me A Coffee"
+      width="150"/>
   </a>
 </p>
 
